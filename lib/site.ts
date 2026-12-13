@@ -6,17 +6,20 @@
 export const site = {
   name: "Elimatex Solutions",
   shortName: "elimatex",
-  url: "https://elimatex.co.ke", // ← change to your live domain
-  tagline: "Websites, software, hosting, bulk SMS & email, IoT, AI and insurance solutions for Kenyan businesses.",
-  description:
-    "Elimatex Solutions designs, builds, hosts and supports the technology businesses run on — websites, custom web apps, hosting, bulk SMS & email, technology consulting, IoT, AI integration and insurance solutions. Based in Nairobi, Kenya.",
-  email: "marynjoki738@gmail.com", // temporary — switch to hello@elimatex.co.ke once domain email is set up
+  url: "https://elimatexsolutions.com", // ← change to your live domain
+  tagline:
+  "Software, websites, POS systems, IoT and automation for businesses.",
+
+description:
+  "Elimatex Solutions is a technology company providing website development, custom business software, POS and inventory systems, e-commerce, managed hosting, bulk SMS and email, IoT solutions, AI integration and insurance software.",
+  email: "info@elimatexsolutions.com", // temporary — switch to hello@elimatex.co.ke once domain email is set up
   phone: "+254 741 243 693", // display format
   whatsapp: "254741243693", // digits only, country code first
   location: "Nairobi, Kenya",
   hours: "Mon – Fri, 8:00 – 17:00",
   social: {
     linkedin: "https://www.linkedin.com/", // ← your company pages
+    tiktok: "https://www.tiktok.com/@elimatex_solutions",
     instagram: "https://www.instagram.com/",
     facebook: "https://www.facebook.com/",
     x: "https://x.com/",

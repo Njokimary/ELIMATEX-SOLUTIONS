@@ -40,3 +40,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# Local machine and development artifacts
+.config/
+.npm/
+.lesshst
+
+# Editor and backup files
+*.save
+*.bak
+*~
+
+# Local Git and SSH configuration
+.gitconfig
+.ssh/

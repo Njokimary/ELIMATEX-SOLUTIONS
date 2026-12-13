@@ -10,7 +10,7 @@ import { pillars } from "@/lib/services";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Website development, custom web apps, web hosting, bulk email & SMS, technology consulting and IoT solutions for Kenyan businesses.",
+    "POS and inventory management systems, website development, custom web apps, web hosting, bulk email and SMS, technology consulting, IoT, AI and insurance solutions for Kenyan businesses.",
 };
 
 export default function ServicesPage() {
@@ -23,7 +23,7 @@ export default function ServicesPage() {
             Everything your business needs, <span className="text-brand-gradient">under one roof.</span>
           </>
         }
-        intro="Eight services, organised into four pillars. Start with one or bring us the whole stack — we make sure it all works together and stays working."
+        intro="Nine services, organised into four pillars. From POS and inventory management to websites, IoT and business automation, we make sure every solution works together and keeps your business moving."
       >
         <Button href="/contact">
           Get a free consultation <Arrow />

@@ -20,32 +20,83 @@ const jakarta = localFont({
   display: "swap",
 });
 
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
+
   title: {
-    default: `${site.name} | Websites, Software, Hosting, SMS & IoT in Nairobi`,
-    template: `%s | ${site.name}`, // inner pages become e.g. "About | Elimatex Solutions"
+    default:
+      "Elimatex Solutions | Software Development, POS & IoT Solutions in Kenya",
+    template: "%s | Elimatex Solutions",
   },
-  description: site.description,
+
+  description:
+    "Elimatex Solutions provides professional software development, website design, POS systems, inventory management, e-commerce, IoT solutions, AI integration and business automation services in Kenya.",
+
+  applicationName: "Elimatex Solutions",
+
   keywords: [
-    "web development Nairobi",
-    "website design Kenya",
+    "software development Kenya",
+    "software development Nairobi",
+    "web development Kenya",
+    "website design Nairobi",
+    "custom software development Kenya",
+    "POS systems Kenya",
+    "POS software Nairobi",
+    "inventory management software Kenya",
+    "ecommerce website development Kenya",
+    "M-Pesa integration Kenya",
+    "IoT solutions Kenya",
+    "business automation Kenya",
     "web hosting Kenya",
     "bulk SMS Kenya",
-    "M-Pesa integration",
-    "IoT solutions Kenya",
-    "technology consulting",
     "AI integration Kenya",
-    "insurance software Kenya",
+    "technology consulting Kenya",
+    "insurance management software Kenya",
   ],
+
   openGraph: {
     type: "website",
     locale: "en_KE",
-    siteName: site.name,
+    siteName: "Elimatex Solutions",
+    title:
+      "Elimatex Solutions | Software Development, POS & IoT Solutions",
+    description:
+      "We build websites, custom business software, POS systems, inventory platforms, IoT solutions and AI-powered business automation for organisations in Kenya.",
     url: site.url,
+    images: [
+      {
+        url: "/opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Elimatex Solutions - Software, POS, IoT and Digital Solutions",
+      },
+    ],
   },
-  twitter: { card: "summary_large_image" },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "Elimatex Solutions | Software Development, POS & IoT Solutions",
+    description:
+      "Websites, custom software, POS, IoT and AI-powered business solutions in Kenya.",
+    images: ["/opengraph-image.png"],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
 };
+
+
 
 export const viewport: Viewport = {
   themeColor: "#1E1B4B",

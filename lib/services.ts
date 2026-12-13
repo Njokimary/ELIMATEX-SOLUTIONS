@@ -30,16 +30,32 @@ export const pillars: Pillar[] = [
     slug: "build",
     number: "01",
     tab: "Build",
-    title: "Websites & custom software",
-    intro: "From a polished company website to the system your team runs on every day.",
+    title: "Business software, POS & websites",
+    intro: "From point-of-sale and inventory management to professional websites and custom business applications.",
     description:
-      "We design and engineer fast, secure websites and web applications around how your business actually works — with M-Pesa, SMS and the tools you already use built in.",
+      "We build reliable POS and inventory management systems, professional websites and custom business applications around how your business works — with M-Pesa, reporting, automation and the tools your team already uses.",
     illustration: "/illustrations/build.svg",
     illustrationAlt: "A custom e-commerce website in a browser with a code editor alongside",
     cta: "Discuss your build",
     services: [
       {
-        code: "W",
+    code: "P",
+    name: "POS & Inventory Management Systems",
+    summary:
+      "Custom point-of-sale and inventory management systems for retail, wholesale and distribution businesses.",
+    features: [
+      "Sales, purchases and inventory tracking",
+      "Multi-branch and multi-user management",
+      "Stock transfers and inventory reporting",
+      "Customer accounts, credit and payment tracking",
+      "M-Pesa and payment integrations",
+      "Business performance reports and analytics",
+    ],
+  },
+
+
+	{
+	code: "W",
         name: "Website Development",
         summary: "Responsive, fast and SEO-ready sites that turn visitors into customers.",
         features: [
